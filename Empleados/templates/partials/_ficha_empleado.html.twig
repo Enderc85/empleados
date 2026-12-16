@@ -1,0 +1,8 @@
+<ul>
+    <li>Nombre: {{empleado.nombre}}</li>
+    <li>Apellido: {{empleado.apellidos}}</li>
+    <li>Email: {{empleado.email}}</li>
+    <li>Foto: <br> <img style="max-width: 250px;max-height: 250px"
+            src="{{ asset('images/empleados/' ~ empleado.foto) }}" alt=""></li>
+    <li>Sección: {{empleado.seccion.nombre}}</li>
+</ul>

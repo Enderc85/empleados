@@ -1,0 +1,10 @@
+{% extends 'base.html.twig' %}
+
+{% block body %}
+<h1>Lista de empleados</h1>
+<hr>
+{% for empleado in empleados %}
+{% include 'partials/_ficha_empleado.html.twig' %}
+
+{% endfor %}
+{% endblock %}
